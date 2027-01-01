@@ -1,0 +1,23 @@
+{
+  "name": "scoredpi-sheet-music-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline sheet music scan DPI calculator, Rastral #0-#8 staff-height pixel calibrator, binary PNG/JPEG OMR preflight auditor, archival batch storage estimator, and SANE/macOS/VueScan profile compiler with POSIX CLI and stdio JSON-RPC 2.0 MCP server.",
+  "type": "module",
+  "main": "src/core.mjs",
+  "bin": {
+    "scoredpi": "./bin/scoredpi.mjs",
+    "scoredpi-mcp": "./src/mcp-server.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/scoredpi.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/any1tan/scoredpi-sheet-music-mcp.git"
+  },
+  "homepage": "https://github.com/any1tan/scoredpi-sheet-music-mcp",
+  "license": "MIT"
+}
