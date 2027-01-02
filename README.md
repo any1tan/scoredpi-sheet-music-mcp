@@ -4,6 +4,19 @@ Zero-dependency offline **Rastral `#0`–`#8` staff-height optical DPI calibrato
 
 Zero external network requests. Zero runtime npm packages. Zero telemetry. Pure ES Modules for Node.js `>= 20`.
 
+## Open-Core (MIT Free) vs. ScoreDPI Studio Pro (`$19` One-Time Instant ZIP)
+
+| Edition & Capability | Open-Core MIT (This Repo — `$0`) | [ScoreDPI Studio Pro (`$19` One-Time ZIP)](https://ko-fi.com/s/e9d6de16b0) |
+| --- | --- | --- |
+| Rastral `#0`–`#8` optical DPI calibrator, binary PNG/JPEG OMR flightcheck & scanner profile compiler (`CLI` + `stdio` MCP) | Included (`MIT`) | Included (`MIT`) |
+| Deterministic verification suite (`node --test tests/scoredpi.test.mjs`) & local CI automation | Included | Included |
+| Offline HTML5 Score Preflight Studio (`connect-src 'none'`) + Chrome/Firefox MV3 Extension + Priority Rastral/OMR Presets | — | **Included in Instant `.ZIP`** |
+| Checkout & Terms | Free (`git clone`) | **[1-Click `$19` Instant Download](https://ko-fi.com/s/e9d6de16b0)** (Card, Apple Pay & PayPal · No Subscription) |
+
+> **Direct `$19` Instant Checkout:** **[Download ScoreDPI Studio Pro (`$19` One-Time `.ZIP`)](https://ko-fi.com/s/e9d6de16b0)** — Offline HTML5 Studio + Chrome/Firefox MV3 Extension + Priority Presets · All bundles: **[ko-fi.com/1tanany/shop](https://ko-fi.com/1tanany/shop)**
+
+---
+
 ## Features
 
 1. **Rastral `#0`–`#8` Staff-Height & Optical DPI Calibrator (`calculateStaffScanDpi` in `src/core.mjs`)**
@@ -56,6 +69,7 @@ npm test
 
 - **Full Formal Spec & Python 3 Verifier (DR-96 Gist #52):** [Rastral Staff Metrology, Scanner Optical DPI Nyquist Limits & OMR MusicXML Binarization Spec](https://gist.github.com/any1tan/890fe23fb6f222ce7127b7b0a6d2c6e4)
 - **Audio Harmony & Key Detection Tool:** [Chord Finder From Audio](https://chordfinderfromaudio.com/)
+- **ScoreDPI Studio Pro (`$19` One-Time Instant `.ZIP` — Offline HTML5 Studio + Chrome/Firefox MV3 Extension + Priority Presets):** [https://ko-fi.com/s/e9d6de16b0](https://ko-fi.com/s/e9d6de16b0)
 - **Offline Pro Companions & Desktop Packs:** [Any1Tan Ko-fi Shop](https://ko-fi.com/1tanany/shop)
 
 ## License
